@@ -24,24 +24,29 @@ class Solution {
         }
     }
     private boolean check(int i,int j,char[][] board){
-        int r=i-1,c=j;
-        while(r>=0){
-            if(board[r][c]=='Q') return false;
-            r--;
-        }
-        r=i-1;
-        c=j-1;
-        while(r>=0 && c>=0){
-            if(board[r][c]=='Q') return false;
-            r--;
-            c--;
-        }
-        r=i-1;
-        c=j+1;
-        while(r>=0 && c<board.length){
-            if(board[r][c]=='Q') return false;
-            r--;
-            c++;
+        // int r=i-1,c=j;
+        // while(r>=0){
+        //     if(board[r][c]=='Q') return false;
+        //     r--;
+        // }
+        // r=i-1;
+        // c=j-1;
+        // while(r>=0 && c>=0){
+        //     if(board[r][c]=='Q') return false;
+        //     r--;
+        //     c--;
+        // }
+        // r=i-1;
+        // c=j+1;
+        // while(r>=0 && c<board.length){
+        //     if(board[r][c]=='Q') return false;
+        //     r--;
+        //     c++;
+        // }
+        for(int k=1;k<=i;k++){
+            if(board[i-k][j]=='Q') return false;
+            if(j-k>=0 && board[i-k][j-k]=='Q') return false;
+            if(j+k<board.length && board[i-k][j+k]=='Q') return false;
         }
         return true;
     }
