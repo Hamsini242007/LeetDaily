@@ -44,9 +44,10 @@ class Solution {
         //     c++;
         // }
         for(int k=1;k<=i;k++){
-            if(board[i-k][j]=='Q') return false;
-            if(j-k>=0 && board[i-k][j-k]=='Q') return false;
-            if(j+k<board.length && board[i-k][j+k]=='Q') return false;
+            // if(board[i-k][j]=='Q') return false;
+            // if(j-k>=0 && board[i-k][j-k]=='Q') return false;
+            // if(j+k<board.length && board[i-k][j+k]=='Q') return false;
+            if((board[i-k][j]=='Q') || (j-k>=0 && board[i-k][j-k]=='Q') || (j+k<board.length && board[i-k][j+k]=='Q')) return false;
         }
         return true;
     }
