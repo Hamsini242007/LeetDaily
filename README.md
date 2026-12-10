@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Hamsini242007/LeetDaily/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Hamsini242007/LeetDaily/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0268-missing-number) |
+| [0282-expression-add-operators](https://github.com/Hamsini242007/LeetDaily/tree/master/0282-expression-add-operators) |
 | [0507-perfect-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0507-perfect-number) |
 | [1922-count-good-numbers](https://github.com/Hamsini242007/LeetDaily/tree/master/1922-count-good-numbers) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Hamsini242007/LeetDaily/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Hamsini242007/LeetDaily/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Hamsini242007/LeetDaily/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Hamsini242007/LeetDaily/tree/master/0205-isomorphic-strings) |
+| [0282-expression-add-operators](https://github.com/Hamsini242007/LeetDaily/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/Hamsini242007/LeetDaily/tree/master/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/Hamsini242007/LeetDaily/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Hamsini242007/LeetDaily/tree/master/0856-score-of-parentheses) |
@@ -216,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Hamsini242007/LeetDaily/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Hamsini242007/LeetDaily/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Hamsini242007/LeetDaily/tree/master/0216-combination-sum-iii) |
+| [0282-expression-add-operators](https://github.com/Hamsini242007/LeetDaily/tree/master/0282-expression-add-operators) |
 ## Bracket Sequences
 |  |
 | ------- |
