@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/Hamsini242007/LeetDaily/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/Hamsini242007/LeetDaily/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Hamsini242007/LeetDaily/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Hamsini242007/LeetDaily/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Hamsini242007/LeetDaily/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/Hamsini242007/LeetDaily/tree/master/1922-count-good-numbers) |
 ## Hash Table
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Hamsini242007/LeetDaily/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Hamsini242007/LeetDaily/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Hamsini242007/LeetDaily/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/Hamsini242007/LeetDaily/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/Hamsini242007/LeetDaily/tree/master/0282-expression-add-operators) |
 | [0507-perfect-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0507-perfect-number) |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Hamsini242007/LeetDaily/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Hamsini242007/LeetDaily/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Hamsini242007/LeetDaily/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/Hamsini242007/LeetDaily/tree/master/0645-set-mismatch) |
 ## Simulation
