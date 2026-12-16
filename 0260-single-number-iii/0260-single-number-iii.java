@@ -7,7 +7,7 @@ class Solution {
         int diff= xor & -xor;
         int a=0,b=0;
         for(int num:nums){
-            if((num & diff) == diff){
+            if((num & diff) == 0){
                 a^=num;
             }else{
                 b^=num;
