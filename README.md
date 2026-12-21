@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Hamsini242007/LeetDaily/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Hamsini242007/LeetDaily/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Hamsini242007/LeetDaily/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/Hamsini242007/LeetDaily/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Hamsini242007/LeetDaily/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Hamsini242007/LeetDaily/tree/master/0876-middle-of-the-linked-list) |
 | [2000-reverse-prefix-of-word](https://github.com/Hamsini242007/LeetDaily/tree/master/2000-reverse-prefix-of-word) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Hamsini242007/LeetDaily/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/Hamsini242007/LeetDaily/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Hamsini242007/LeetDaily/tree/master/0283-move-zeroes) |
 | [0645-set-mismatch](https://github.com/Hamsini242007/LeetDaily/tree/master/0645-set-mismatch) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hamsini242007/LeetDaily/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Hamsini242007/LeetDaily/tree/master/2778-sum-of-squares-of-special-elements) |
