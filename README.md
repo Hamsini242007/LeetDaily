@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Hamsini242007/LeetDaily/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Hamsini242007/LeetDaily/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Hamsini242007/LeetDaily/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/Hamsini242007/LeetDaily/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Hamsini242007/LeetDaily/tree/master/0876-middle-of-the-linked-list) |
 | [2000-reverse-prefix-of-word](https://github.com/Hamsini242007/LeetDaily/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Hamsini242007/LeetDaily/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/Hamsini242007/LeetDaily/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Hamsini242007/LeetDaily/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/Hamsini242007/LeetDaily/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/Hamsini242007/LeetDaily/tree/master/0645-set-mismatch) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hamsini242007/LeetDaily/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Hamsini242007/LeetDaily/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Hamsini242007/LeetDaily/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Hamsini242007/LeetDaily/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/Hamsini242007/LeetDaily/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/Hamsini242007/LeetDaily/tree/master/0645-set-mismatch) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hamsini242007/LeetDaily/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Hamsini242007/LeetDaily/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -355,9 +358,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/Hamsini242007/LeetDaily/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Hamsini242007/LeetDaily/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/Hamsini242007/LeetDaily/tree/master/0455-assign-cookies) |
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Hamsini242007/LeetDaily/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/Hamsini242007/LeetDaily/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Hamsini242007/LeetDaily/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Hamsini242007/LeetDaily/tree/master/3723-maximize-sum-of-squares-of-digits) |
