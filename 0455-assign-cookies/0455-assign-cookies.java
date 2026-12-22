@@ -1,6 +1,5 @@
 class Solution {
     public int findContentChildren(int[] g, int[] s) {
-        if(s.length==0) return 0;
         Arrays.sort(s);
         Arrays.sort(g);
         int i=0,j=0,m=g.length,n=s.length,count=0;
