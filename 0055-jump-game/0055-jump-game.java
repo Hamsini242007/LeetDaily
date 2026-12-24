@@ -3,10 +3,9 @@ class Solution {
         int n=nums.length, maxr=nums[0];
         if(n==1) return true;
         for(int i=0;i<n;i++){
-            if(i>maxr) break;
+            if(i>maxr) return false;
             maxr=(i+nums[i]>maxr)?(i+nums[i]):maxr;
-            if(maxr>=n-1) return true;
         }
-        return false;
+        return true;
     }
 }
