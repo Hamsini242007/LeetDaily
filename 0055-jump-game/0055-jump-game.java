@@ -1,7 +1,7 @@
 class Solution {
     public boolean canJump(int[] nums) {
-        int n=nums.length, maxr=nums[0];
-        for(int i=0;i<n;i++){
+        int maxr=nums[0];
+        for(int i=0;i<nums.length;i++){
             if(i>maxr) return false;
             maxr=(i+nums[i]>maxr)?(i+nums[i]):maxr;
         }
