@@ -10,6 +10,6 @@ JOIN(
     SELECT account, SUM(amount) AS balance
     FROM transactions
     GROUP BY account
-    HAVING SUM(amount)>10000
+    HAVING balance>10000
 ) t
 ON u.account=t.account;
