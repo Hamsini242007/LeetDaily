@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/Hamsini242007/LeetDaily/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Hamsini242007/LeetDaily/tree/master/0283-move-zeroes) |
+| [0435-non-overlapping-intervals](https://github.com/Hamsini242007/LeetDaily/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Hamsini242007/LeetDaily/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/Hamsini242007/LeetDaily/tree/master/0645-set-mismatch) |
 | [0860-lemonade-change](https://github.com/Hamsini242007/LeetDaily/tree/master/0860-lemonade-change) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Hamsini242007/LeetDaily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/Hamsini242007/LeetDaily/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Hamsini242007/LeetDaily/tree/master/0152-maximum-product-subarray) |
+| [0435-non-overlapping-intervals](https://github.com/Hamsini242007/LeetDaily/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/Hamsini242007/LeetDaily/tree/master/0678-valid-parenthesis-string) |
 ## Manacher
 |  |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Hamsini242007/LeetDaily/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Hamsini242007/LeetDaily/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Hamsini242007/LeetDaily/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/Hamsini242007/LeetDaily/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Hamsini242007/LeetDaily/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/Hamsini242007/LeetDaily/tree/master/0645-set-mismatch) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hamsini242007/LeetDaily/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -372,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Hamsini242007/LeetDaily/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/Hamsini242007/LeetDaily/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Hamsini242007/LeetDaily/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/Hamsini242007/LeetDaily/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/Hamsini242007/LeetDaily/tree/master/0860-lemonade-change) |
